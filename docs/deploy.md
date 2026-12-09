@@ -5,6 +5,8 @@
 %
 % The full license is in the file LICENSE, distributed with this software.
 
+(deploy)=
+
 # Deploying Voilà
 
 The deployment docs are split up in two parts. First there is the

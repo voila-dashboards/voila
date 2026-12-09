@@ -190,6 +190,7 @@ class Voila(Application):
         "autoreload": "Voila.autoreload",
         "base_url": "Voila.base_url",
         "port": "Voila.port",
+        "ip": "Voila.ip",
         "static": "Voila.static_root",
         "server_url": "Voila.server_url",
         "pool_size": "VoilaConfiguration.default_pool_size",
