@@ -52,7 +52,7 @@ voila <path-to-notebook> --theme="JupyterLab Miami Nights"
 ```
 
 :::{note}
-The theme argument is the theme name displayed in JupyterLab, not the name of the python package. Changing the theme from the notebook metadata may change in the future if this feature moves to nbconvert.
+The theme argument is the theme name displayed in JupyterLab, not the name of the Python package. Changing the theme from the notebook metadata may change in the future if this feature moves to nbconvert.
 :::
 
 :::{warning}
@@ -91,8 +91,8 @@ The template can also be set in the notebook metadata, under `metadata/voila/tem
 :alt: Edit metadata
 ```
 
-System administrators who want to disable changing the theme, can pass ``` --VoilaConfiguration.allow_template_override=NO` or
-``--VoilaConfiguration.allow_template_override=NOTEBOOK ``` to disable changing the theme completely, or only allow it from the notebook metadata.
+System administrators who want to disable changing the template, can pass `--VoilaConfiguration.allow_template_override=NO` or
+`--VoilaConfiguration.allow_template_override=NOTEBOOK` to disable changing the template completely, or only allow it from the notebook metadata.
 
 :::{note}
 Changing the template from the notebook metadata may change in the future if this feature moves to nbconvert.
@@ -314,7 +314,7 @@ c.VoilaConfiguration.page_config_hook = page_config_hook
 
 ```
 
-- Start Voilà from a python script:
+- Start Voilà from a Python script:
 
 Here is an example of a custom `prelaunch-hook` to execute a notebook with `papermill`, and a `page_config_hook` to add a custom labextensions URL:
 
