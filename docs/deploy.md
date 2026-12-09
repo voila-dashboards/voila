@@ -151,7 +151,7 @@ High level instructions, specific to Voilà can be found below:
    git commit -m "my message"
    ```
 
-5. Create an Railway instance and push the code.
+5. Create a Railway instance and push the code.
 
    ```bash
    railway init
@@ -404,7 +404,7 @@ With the following configuration:
 </VirtualHost>
 ```
 
-For the record, Voila was instanciated with the following command line:
+For the record, Voila was instantiated with the following command line:
 
 ```
 $ voila --autoreload=True --port=50001 --base_url=/voila/
@@ -437,6 +437,6 @@ To setup ngrok, follow the [Download and setup ngrok](https://ngrok.com/download
 
 1. Start Voilà locally: `voila --no-browser my_notebook.ipynb`
 2. In a new terminal window, start ngrok: `ngrok http 8866`
-3. Copy the link from the ngrok terminal window. The links looks like the following: `8bb6fded.ngrok.io`
+3. Copy the link from the ngrok terminal window. The link looks like the following: `8bb6fded.ngrok.io`
 4. Send the link
 5. When using the ngrok link, the requests will be forwarded to your local instance of Voilà.
