@@ -1,7 +1,7 @@
 [build-system]
 requires = [
     "hatchling>=1.8.1",
-    "jupyterlab==4.5.10",
+    "jupyter-builder>=1.2.0,<2",
     "jupyter_core",
 ]
 build-backend = "hatchling.build"
@@ -171,10 +171,10 @@ skip = [
 
 [tool.jupyter-releaser.hooks]
 before-bump-version = [
-    "python -m pip install hatch jupyterlab~=4.0",
+    "python -m pip install hatch 'jupyter-builder>=1.2.0,<2'",
 ]
 before-build-npm = [
-    "python -m pip install jupyterlab~=4.0",
+    "python -m pip install 'jupyter-builder>=1.2.0,<2'",
     "jlpm",
     "jlpm clean",
     "jlpm build:prod",

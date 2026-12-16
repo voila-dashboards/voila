@@ -27,30 +27,24 @@ jobs:
 
       - name: Install dependencies
         if: ${{ matrix.ipywidgets == 'latest' }}
-        env:
-          # jupyter-builder gets the JupyterLab core metadata from the GitHub API
-          GITHUB_TOKEN: ${{ github.token }}
         run: |
           python -m pip install -r requirements-visual-test.txt
           python -m pip install jupyterlab_miami_nights --no-deps
           python -m pip install ".[test]"
           jlpm
-          jlpm build --concurrency 1
+          jlpm build
           python -m pip install jupyter-server==${{ matrix.jupyter-server-version }}
           cd ui-tests
           jlpm install
 
       - name: Install dependencies
         if: ${{ matrix.ipywidgets == '7' }}
-        env:
-          # jupyter-builder gets the JupyterLab core metadata from the GitHub API
-          GITHUB_TOKEN: ${{ github.token }}
         run: |
           python -m pip install -r requirements-visual-test.txt
           python -m pip install jupyterlab_miami_nights --no-deps
           python -m pip install ".[test7]"
           jlpm
-          jlpm build --concurrency 1
+          jlpm build
           python -m pip install jupyter-server==${{ matrix.jupyter-server-version }}
           cd ui-tests
           jlpm install

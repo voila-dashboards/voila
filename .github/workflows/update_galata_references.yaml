@@ -23,7 +23,7 @@ jobs:
     strategy:
       matrix:
         python-version: [3.10]
-        node-version: [18.x]
+        node-version: [22.x]
 
     steps:
       - uses: jupyterlab/maintainer-tools/.github/actions/update-snapshots-checkout@main
@@ -42,7 +42,6 @@ jobs:
           python -m pip install ".[test]"
           jlpm
           jlpm build
-          jupyter labextension develop . --overwrite
           cd ui-tests
           jlpm install
 
