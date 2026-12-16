@@ -5191,7 +5191,7 @@ __metadata:
     "@rspack/cli": ^2.3.4
     "@rspack/core": ^2.3.4
     "@types/node": ~18.8.3
-    "@voila-dashboards/widgets-manager8": ^0.5.13
+    "@voila-dashboards/widgets-manager8": ^0.5.14
     fs-extra: ^9.1.0
     glob: ~7.1.6
     npm-run-all: ^4.1.5
@@ -5232,7 +5232,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@voila-dashboards/widgets-manager8@^0.5.13, @voila-dashboards/widgets-manager8@workspace:packages/widgets_manager8":
+"@voila-dashboards/widgets-manager8@^0.5.14, @voila-dashboards/widgets-manager8@workspace:packages/widgets_manager8":
   version: 0.0.0-use.local
   resolution: "@voila-dashboards/widgets-manager8@workspace:packages/widgets_manager8"
   dependencies:

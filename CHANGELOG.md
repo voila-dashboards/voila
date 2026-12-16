@@ -2,6 +2,34 @@
 
 <!-- <START NEW CHANGELOG ENTRY> -->
 
+## 0.5.14
+
+([Full Changelog](https://github.com/voila-dashboards/voila/compare/@voila-dashboards/jupyterlab-preview@2.3.13...f325ce5dee48bb090feef56d815c66171fa621e5))
+
+### Bugs fixed
+
+- Fix MathJax loader loop with default settings [#1571](https://github.com/voila-dashboards/voila/pull/1571) ([@jtpio](https://github.com/jtpio), [@martinRenou](https://github.com/martinRenou))
+
+### Maintenance and upkeep improvements
+
+- Add server extension UI tests [#1574](https://github.com/voila-dashboards/voila/pull/1574) ([@jtpio](https://github.com/jtpio), [@martinRenou](https://github.com/martinRenou))
+- Fix the UI tests [#1572](https://github.com/voila-dashboards/voila/pull/1572) ([@jtpio](https://github.com/jtpio), [@martinRenou](https://github.com/martinRenou), [@trungleduc](https://github.com/trungleduc))
+
+### Other merged PRs
+
+- docs: fix dead link to the nbconvert classic template [#1567](https://github.com/voila-dashboards/voila/pull/1567) ([@farisbasha](https://github.com/farisbasha), [@trungleduc](https://github.com/trungleduc))
+
+### Contributors to this release
+
+The following people contributed discussions, new ideas, code and documentation contributions, and review.
+See [our definition of contributors](https://github-activity.readthedocs.io/en/latest/use/#how-does-this-tool-define-contributions-in-the-reports).
+
+([GitHub contributors page for this release](https://github.com/voila-dashboards/voila/graphs/contributors?from=2026-09-04&to=2026-12-16&type=c))
+
+@farisbasha ([activity](https://github.com/search?q=repo%3Avoila-dashboards%2Fvoila+involves%3Afarisbasha+updated%3A2026-09-04..2026-12-16&type=Issues)) | @jtpio ([activity](https://github.com/search?q=repo%3Avoila-dashboards%2Fvoila+involves%3Ajtpio+updated%3A2026-09-04..2026-12-16&type=Issues)) | @martinRenou ([activity](https://github.com/search?q=repo%3Avoila-dashboards%2Fvoila+involves%3AmartinRenou+updated%3A2026-09-04..2026-12-16&type=Issues)) | @trungleduc ([activity](https://github.com/search?q=repo%3Avoila-dashboards%2Fvoila+involves%3Atrungleduc+updated%3A2026-09-04..2026-12-16&type=Issues))
+
+<!-- <END NEW CHANGELOG ENTRY> -->
+
 ## 0.5.13
 
 ([Full Changelog](https://github.com/voila-dashboards/voila/compare/@voila-dashboards/jupyterlab-preview@2.3.12...d7b7f93f5faca9f8b64f26cae7ebe831396f42b4))
@@ -26,8 +54,6 @@ See [our definition of contributors](https://github-activity.readthedocs.io/en/l
 ([GitHub contributors page for this release](https://github.com/voila-dashboards/voila/graphs/contributors?from=2026-04-22&to=2026-09-04&type=c))
 
 @Haleshot ([activity](https://github.com/search?q=repo%3Avoila-dashboards%2Fvoila+involves%3AHaleshot+updated%3A2026-04-22..2026-09-04&type=Issues)) | @MalteIwanicki ([activity](https://github.com/search?q=repo%3Avoila-dashboards%2Fvoila+involves%3AMalteIwanicki+updated%3A2026-04-22..2026-09-04&type=Issues)) | @martinRenou ([activity](https://github.com/search?q=repo%3Avoila-dashboards%2Fvoila+involves%3AmartinRenou+updated%3A2026-04-22..2026-09-04&type=Issues)) | @trungleduc ([activity](https://github.com/search?q=repo%3Avoila-dashboards%2Fvoila+involves%3Atrungleduc+updated%3A2026-04-22..2026-09-04&type=Issues))
-
-<!-- <END NEW CHANGELOG ENTRY> -->
 
 ## 0.5.12
 
