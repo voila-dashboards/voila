@@ -37,7 +37,7 @@ jobs:
             jupyterlab_pygments=0.1.0
             pytest-cov
             pytest-rerunfailures
-            nodejs=18
+            nodejs=22
             yarn=3
             ipywidgets
             matplotlib
@@ -99,7 +99,7 @@ jobs:
             jupyterlab_pygments=0.1.0
             pytest-cov
             pytest-rerunfailures
-            nodejs=18
+            nodejs=22
             yarn=3
             ipywidgets
             matplotlib
@@ -142,12 +142,11 @@ jobs:
 
       - uses: actions/setup-node@v2
         with:
-          node-version: '18'
+          node-version: '22'
 
       - name: Install dependencies
         run: |
           python -m pip install jupyterlab_pygments==0.1.0 pytest-cov pytest-rerunfailures ipywidgets matplotlib traitlets ipykernel
-          yarn install --network-timeout 100000
           python -m pip install ".[test]"
           cd tests/test_template
           pip install .
