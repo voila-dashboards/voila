@@ -73,7 +73,6 @@
     "tsc-watch": "^6.0.0",
     "typescript": "~5.0.2",
     "watch": "^1.0.2",
-    "webpack-bundle-analyzer": "^4.4.0",
     "webpack-merge": "^5.7.3",
     "whatwg-fetch": "^3.0.0"
   },

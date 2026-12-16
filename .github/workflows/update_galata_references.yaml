@@ -42,7 +42,6 @@ jobs:
           python -m pip install ".[test]"
           jlpm
           jlpm build
-          jupyter-builder develop . --overwrite
           cd ui-tests
           jlpm install
 

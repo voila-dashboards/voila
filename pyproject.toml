@@ -56,7 +56,6 @@ file = "LICENSE"
 dev = [
     "black",
     "hatch",
-    "jupyter-builder>=1.2.0,<2",
     "pre-commit",
     "jupyter_releaser",
 ]
