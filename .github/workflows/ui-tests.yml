@@ -65,6 +65,13 @@ jobs:
         run: jlpm run test
         working-directory: ui-tests
 
+      - name: Test the server extension
+        if: always()
+        env:
+          PROGRESSIVE_RENDERING: ${{ matrix.progressive_rendering }}
+        run: jlpm run test:server-extension
+        working-directory: ui-tests
+
       - name: Set test report name for progressive rendering
         if: always() && matrix.progressive_rendering == true
         run: |
@@ -102,3 +109,12 @@ jobs:
           name: ${{ env.TEST_REPORT_NAME }}
           path: |
             ui-tests/playwright-report
+
+      - name: Upload Playwright Test report for the server extension
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.TEST_REPORT_NAME }}-server-extension
+          path: |
+            ui-tests/server-extension/test-results
+            ui-tests/server-extension/playwright-report

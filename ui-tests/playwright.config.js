@@ -3,6 +3,7 @@ const baseConfig = require('@jupyterlab/galata/lib/playwright-config');
 module.exports = {
   ...baseConfig,
   timeout: 240000,
+  testIgnore: 'server-extension/**',
   reporter: [
     [process.env.CI ? 'dot' : 'list'],
     [

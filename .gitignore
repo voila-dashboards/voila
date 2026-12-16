@@ -52,6 +52,8 @@ ui-tests/playwright-report
 ui-tests/test-results
 ui-tests/benchmark-results
 ui-tests/jlab_root
+ui-tests/server-extension/playwright-report
+ui-tests/server-extension/test-results
 
 .yarn/
 
