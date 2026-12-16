@@ -61,7 +61,6 @@
   },
   "devDependencies": {
     "@jupyter/builder": "^1.4.0",
-    "@module-federation/runtime-tools": "^2.0.0",
     "@rspack/cli": "^2.3.4",
     "@rspack/core": "^2.3.4",
     "@types/node": "~18.8.3",
