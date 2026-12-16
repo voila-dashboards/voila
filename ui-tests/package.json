@@ -9,6 +9,7 @@
     "start:detached": "yarn run start&",
     "test": "npx playwright test",
     "test:debug": "PWDEBUG=1 playwright test",
+    "test:server-extension": "npx playwright test -c server-extension",
     "test:report": "http-server ./playwright-report -a localhost -o",
     "test:update": "npx playwright test --update-snapshots",
     "test:update:progressive_rendering": "PROGRESSIVE_RENDERING=true && npx playwright test --update-snapshots"
