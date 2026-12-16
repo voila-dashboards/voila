@@ -133,13 +133,9 @@ def get_page_config(
         "extensionConfig": voila_configuration.extension_config,
         "progressiveRendering": voila_configuration.progressive_rendering,
     }
-    mathjax_config = settings.get("mathjax_config", "TeX-AMS_CHTML-full,Safe")
-    mathjax_url = settings.get(
-        "mathjax_url",
-        "https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/latest.min.js",
-    )
-    page_config.setdefault("mathjaxConfig", mathjax_config)
-    page_config.setdefault("fullMathjaxUrl", mathjax_url)
+    # MathJax 2 is opt-in: without these settings the frontend uses MathJax 3.
+    page_config.setdefault("mathjaxConfig", settings.get("mathjax_config"))
+    page_config.setdefault("fullMathjaxUrl", settings.get("mathjax_url"))
     labextensions_path = get_voila_labextensions_path(
         voila_configuration.extra_labextensions_path
     )
