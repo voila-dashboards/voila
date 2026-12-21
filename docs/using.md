@@ -36,6 +36,18 @@ voila notebooks/bqplot.ipynb
 Voilà displays a message when your notebook-based application is live.
 By default, Voilà runs at `localhost:8866`.
 
+The server listens only on `localhost`. To serve the dashboard on
+another network interface, use the `--ip` option (equivalently `--Voila.ip`):
+
+```bash
+voila --ip=0.0.0.0 my_notebook.ipynb
+```
+
+Set the address to `0.0.0.0` to listen on all network interfaces (for example
+when running behind a reverse proxy or in a container); leaving the default
+`localhost` keeps the server reachable only from the local machine. The port
+can be changed with `--port` (see {ref}`deploy` for deployment options).
+
 To serve a **directory of Jupyter Notebooks**, navigate to the directory
 you'd like to serve, then simply run `voila`:
 
