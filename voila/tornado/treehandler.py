@@ -72,7 +72,7 @@ class TornadoVoilaTreeHandler(VoilaTreeHandler):
             page_config = get_page_config(**page_config_kwargs)
 
             if self.page_config_hook:
-                self.page_config_hook(
+                page_config = self.page_config_hook(
                     page_config,
                     **page_config_kwargs,
                     notebook_path=path,
