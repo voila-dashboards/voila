@@ -35,8 +35,8 @@ class RequestInfoSocketHandler(WebSocketHandler):
     def on_close(self) -> None:
         for k_id, waiter in RequestInfoSocketHandler._waiters.items():
             if waiter == self:
+                del RequestInfoSocketHandler._waiters[k_id]
                 break
-        del RequestInfoSocketHandler._waiters[k_id]
 
     @classmethod
     def send_updates(cls: "RequestInfoSocketHandler", msg: Dict) -> None:
