@@ -22,6 +22,14 @@ async def test_static_file_not_found(voila_app, app, base_url, http_server_clien
         )
 
 
+@pytest.mark.parametrize("path", ["lab", "lab/static", "lab/other/voila.js"])
+async def test_static_file_malformed_path(
+    voila_app, app, base_url, http_server_client, path
+):
+    with pytest.raises(tornado.httpclient.HTTPClientError, match="HTTP 404.*"):
+        await http_server_client.fetch(f"{base_url}voila/templates/{path}")
+
+
 async def test_static_file_availability_default(
     voila_app, app, base_url, http_server_client
 ):
