@@ -34,8 +34,10 @@ class TemplateStaticFileHandler(tornado.web.StaticFileHandler):
     def parse_url_path(self, path):
         # since we cannot determine the template from validate_absolute_path
         # we get all possible roots here:
-        template, static, _ignore = path.split("/", 2)
-        assert static == "static"
+        parts = path.split("/", 2)
+        if len(parts) != 3 or parts[1] != "static":
+            raise tornado.web.HTTPError(404)
+        template = parts[0]
         self.roots = collect_static_paths(["voila", "nbconvert"], template)
         # simply forward the call
         return super().parse_url_path(path)
