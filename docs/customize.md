@@ -52,11 +52,11 @@ voila <path-to-notebook> --theme="JupyterLab Miami Nights"
 ```
 
 :::{note}
-The theme argument is the theme name displayed in JupyterLab, not the name of the python package. Changing the theme from the notebook metadata may change in the future if this features moves to nbconvert.
+The theme argument is the theme name displayed in JupyterLab, not the name of the Python package. Changing the theme from the notebook metadata may change in the future if this feature moves to nbconvert.
 :::
 
 :::{warning}
-Theme are specific to the "lab" template, they will not work for the "classic" template. Custom JupyterLab themes work only with the default tree page, the classic tree page supports only the light and dark theme.
+Themes are specific to the "lab" template, they will not work for the "classic" template. Custom JupyterLab themes work only with the default tree page, the classic tree page supports only the light and dark theme.
 :::
 
 ## Controlling the nbconvert template
@@ -85,17 +85,17 @@ voila <path-to-notebook> --template=gridstack
 
 Or by passing in the query parameter `template`, e.g. a URL like `http://localhost:8867/voila/render/query-strings.ipynb?template=material` (Note that this requires installing voila-material).
 
-The template can also set in the notebook metadata, under `metadata/voila/template` by editing the notebook file manually, or using the metadata editor in for instance the classical notebook
+The template can also be set in the notebook metadata, under `metadata/voila/template` by editing the notebook file manually, or using the metadata editor in for instance the classical notebook
 
 ```{image} metadata-template-classic.png
 :alt: Edit metadata
 ```
 
-System administrators who want to disable changing the theme, can pass ``` --VoilaConfiguration.allow_template_override=NO` or
-``--VoilaConfiguration.allow_template_override=NOTEBOOK ``` to disable changing the theme completely, or only allow it from the notebook metadata.
+System administrators who want to disable changing the template, can pass `--VoilaConfiguration.allow_template_override=NO` or
+`--VoilaConfiguration.allow_template_override=NOTEBOOK` to disable changing the template completely, or only allow it from the notebook metadata.
 
 :::{note}
-Changing the template from the notebook metadata may change in the future if this features moves to nbconvert.
+Changing the template from the notebook metadata may change in the future if this feature moves to nbconvert.
 :::
 
 :::{warning}
@@ -302,19 +302,19 @@ Here is an example of the configuration file. This file needs to be placed in th
 
 ```python
 def prelaunch_hook_function(req, notebook, cwd):
-   """Do your stuffs here"""
+   """Do your stuff here"""
    return notebook
 
 def page_config_hook_function(current_page_config, **kwargs):
    """Modify the current_page_config"""
-   return new_page_config
+   return current_page_config
 
-c.VoilaConfiguration.prelaunch_hook = hook_function
+c.VoilaConfiguration.prelaunch_hook = prelaunch_hook_function
 c.VoilaConfiguration.page_config_hook = page_config_hook
 
 ```
 
-- Start Voilà from a python script:
+- Start Voilà from a Python script:
 
 Here is an example of a custom `prelaunch-hook` to execute a notebook with `papermill`, and a `page_config_hook` to add a custom labextensions URL:
 
@@ -360,8 +360,8 @@ def page_config_hook(
    voila_configuration: VoilaConfiguration,
    notebook_path: str
 ):
-    page_config['fullLabextensionsUrl'] = '/custom/labextensions_url'
-    return page_config
+    current_page_config['fullLabextensionsUrl'] = '/custom/labextensions_url'
+    return current_page_config
 
 ```
 
@@ -369,7 +369,7 @@ You can use both hooks simultaneously to customize notebook execution and fronte
 
 ```python
 from voila.app import Voila
-from voila.config import VoilaConfiguration
+from voila.configuration import VoilaConfiguration
 
 # customize config how you like
 config = VoilaConfiguration()
@@ -408,7 +408,7 @@ follow these steps:
    ```
 
 4. When you call `voila`, configure the static folder by using the
-   `--static` kwarg, or by configuring `--VoilaConfiguration.static_root`.
+   `--static` kwarg, or by configuring `--Voila.static_root`.
 
 Any folders / files that are inside the folder given with this configuration
 will be copied to `{{resources.base_url}}voila/static/`.
